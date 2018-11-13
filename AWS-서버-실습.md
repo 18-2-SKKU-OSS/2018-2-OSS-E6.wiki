@@ -1,3 +1,3 @@
-http://52.15.156.6/wordpress/wp-admin/
+http://52.15.156.6/wordpress/
 
 어려웠다..
